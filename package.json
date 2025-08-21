@@ -1,0 +1,15 @@
+{
+  "name": "queue-processor",
+  "version": "1.0.0",
+  "description": "Actions queuing, processed in parallel",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
