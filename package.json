@@ -1,7 +1,7 @@
 {
   "name": "queue-processor",
   "version": "1.0.0",
-  "description": "Actions queuing, processed in parallel",
+  "description": "Pool of threads for executing async actions",
   "main": "index.js",
   "scripts": {
     "build": "tsc"
